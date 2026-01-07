@@ -21,9 +21,5 @@ You can download and install the APK from here:
 
 [Download APK](https://github.com/Ansarisaad2454/TalkMore/blob/main/Talk%20More.apk)
 
-## ⚠️ Note
-The original Android Studio project files were lost.  
-This repository contains the **compiled APK file** for demonstration and academic purposes.
-
 ## 👨‍💻 Developer
 **Saad Ansari**
